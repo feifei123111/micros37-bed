@@ -26,6 +26,9 @@ EXCUSE = (
 )
 
 
+assert len(EXCUSE) <= 280, "the bed gets at most 280 characters"
+
+
 def speak() -> None:
     makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as stream:
